@@ -1,0 +1,7 @@
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\bin\Debug\CalculatorIMT.exe.config
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\bin\Debug\CalculatorIMT.exe
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\bin\Debug\CalculatorIMT.pdb
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\obj\Debug\CalculatorIMT.csproj.AssemblyReference.cache
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\obj\Debug\CalculatorIMT.csproj.CoreCompileInputs.cache
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\obj\Debug\CalculatorIMT.exe
+D:\23p-1 Кибардин Владимир\Барохло\CalculatorIMT\obj\Debug\CalculatorIMT.pdb
